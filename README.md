@@ -1,0 +1,1 @@
+A small repository for my personal notes to keep track of how to set up things, mostly for my personal reference.
